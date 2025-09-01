@@ -40,7 +40,7 @@ Clone the repository:
 git clone <your-repository-url>
 cd <your-repository-name>
 
-Install the dependencies:
+Install the dependencies :
 
 npm install
 
